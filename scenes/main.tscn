@@ -1,0 +1,491 @@
+[gd_scene format=3 uid="uid://e6ma2s0brhu6"]
+
+[ext_resource type="Script" uid="uid://bm0m6v4i5x57o" path="res://scenes/main.gd" id="1_0wfyh"]
+[ext_resource type="Script" uid="uid://5vbr78pgq5hm" path="res://scenes/player_cam.gd" id="3_sugp2"]
+[ext_resource type="AudioStream" uid="uid://c6jc5ic36jpjg" path="res://скример 1.mp3" id="4_choun"]
+[ext_resource type="Texture2D" uid="uid://5am13asmra2f" path="res://scenes/Gemini_Generated_Image_qrjjs4qrjjs4qrjj-removebg-preview.png" id="4_jyhfs"]
+[ext_resource type="PackedScene" uid="uid://boi1ctuopqj8" path="res://horrormap.glb" id="4_tbgi4"]
+[ext_resource type="PackedScene" uid="uid://bl4td1ryho4yy" path="res://bear+animatronic+3d+model.glb" id="5_tbgi4"]
+[ext_resource type="PackedScene" uid="uid://qeiucocdptue" path="res://concrete_wall.glb" id="6_tefeu"]
+[ext_resource type="PackedScene" uid="uid://0sk6h3wpshmg" path="res://damaged_wall.glb" id="7_o6xl0"]
+[ext_resource type="AudioStream" uid="uid://hlgqi2pbwjni" path="res://fnaf-door-slamming.mp3" id="9_ya4ey"]
+[ext_resource type="AudioStream" uid="uid://ugt08pp1n6mp" path="res://fnaf-monitor-pulled-up.mp3" id="10_eb6dy"]
+[ext_resource type="AudioStream" uid="uid://c6nil46cvamfs" path="res://стук в двкерь.mp3" id="11_eb6dy"]
+[ext_resource type="PackedScene" uid="uid://cc27waa2nirg0" path="res://simple_office_table.glb" id="12_trceg"]
+[ext_resource type="PackedScene" uid="uid://dvxf6k42gwxno" path="res://rusted+robot+bunny+3d+model.glb" id="13_trceg"]
+[ext_resource type="PackedScene" uid="uid://1ddqno4rcrok" path="res://monitors_fnaf_1.glb" id="14_jkv2x"]
+[ext_resource type="PackedScene" uid="uid://ceceu3bg75ypm" path="res://fnaf_table_new.glb" id="15_jbj1t"]
+[ext_resource type="PackedScene" uid="uid://ynx5tdbli636" path="res://metal_fnaf_door.glb" id="16_jbj1t"]
+
+[sub_resource type="Environment" id="Environment_tbgi4"]
+ambient_light_color = Color(0.22853687, 0.18378192, 0.07282088, 1)
+ambient_light_energy = 0.1
+tonemap_mode = 3
+glow_enabled = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jkv2x"]
+albedo_color = Color(0, 0, 0, 1)
+
+[node name="main" type="Node3D" unique_id=900058091 node_paths=PackedStringArray("energy_label", "time_label", "camera_menu", "screamer_ui", "player_cam", "cam_1_burger", "cam_2_corridor", "cam_3_room", "cam_4_kidroom", "kanjo_mesh", "pos_burger", "pos_corridor", "pos_office", "springy_mesh", "pos_0_springy", "pos_1_kid_room", "pos_2_corridor", "pos_3_corridor2", "pos_4_corridor3", "pos_5_office", "door_left_mesh", "door_right_mesh", "light_left", "light_right", "screamer_sound", "door_sound", "tablet_sound", "kanjo_step_sound")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -129.9331)
+script = ExtResource("1_0wfyh")
+energy_label = NodePath("CanvasLayer/Label")
+time_label = NodePath("CanvasLayer/TimeLabel")
+camera_menu = NodePath("CanvasLayer/CameraMenu")
+screamer_ui = NodePath("CanvasLayer/Screamerui")
+player_cam = NodePath("player_cam")
+cam_1_burger = NodePath("Cam1_Hall")
+cam_2_corridor = NodePath("Cam2_corridor")
+cam_3_room = NodePath("Cam3_corridor2")
+cam_4_kidroom = NodePath("Cam4_kidroom")
+kanjo_mesh = NodePath("Kanjo/bear+animatronic+3d+model")
+pos_burger = NodePath("Pos0_Burger")
+pos_corridor = NodePath("Pos1_Corridor")
+pos_office = NodePath("Pos2_Office")
+springy_mesh = NodePath("Springy/rusted+robot+bunny+3d+model")
+pos_0_springy = NodePath("pos_0_springy")
+pos_1_kid_room = NodePath("pos_1_kid_room")
+pos_2_corridor = NodePath("pos_2_corridor")
+pos_3_corridor2 = NodePath("pos_3_corridor2")
+pos_4_corridor3 = NodePath("pos_4_corridor3")
+pos_5_office = NodePath("pos_5_office")
+door_left_mesh = NodePath("leftdoor")
+door_right_mesh = NodePath("rightdoor")
+light_left = NodePath("leftlight")
+light_right = NodePath("leftlight2")
+screamer_sound = NodePath("ScreamerSound")
+door_sound = NodePath("doorsound")
+tablet_sound = NodePath("tabletsound")
+kanjo_step_sound = NodePath("kanjosteps")
+
+[node name="Pos0_Burger" type="Marker3D" parent="." unique_id=933778159]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 529.18195, 0, 416.73083)
+
+[node name="Pos1_Corridor" type="Marker3D" parent="." unique_id=1888139348]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 630.05743, 0, 229.8634)
+
+[node name="Pos2_Office" type="Marker3D" parent="." unique_id=1079266081]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 239.69287, 0, 236.47824)
+
+[node name="Timer" type="Timer" parent="." unique_id=1629032457]
+wait_time = 3.0
+autostart = true
+
+[node name="player_cam" type="Camera3D" parent="." unique_id=1547828460]
+transform = Transform3D(-0.999972, 0, 0.007487378, 0, 1, 0, -0.007487378, 0, -0.999972, 0, 63.00183, 168.57346)
+script = ExtResource("3_sugp2")
+
+[node name="Cam1_Hall" type="Camera3D" parent="." unique_id=1252369956]
+transform = Transform3D(0.67580897, 0, -0.7370769, 0, 1, 0, 0.7370769, 0, 0.67580897, 186.95053, 84.96892, 775.69934)
+
+[node name="Cam4_kidroom" type="Camera3D" parent="." unique_id=127796783]
+transform = Transform3D(-0.6711774, 0, 0.7412968, 0, 1, 0, -0.7412968, 0, -0.6711774, -141.68158, 117.326675, 343.50903)
+fov = 92.9
+
+[node name="Cam2_corridor" type="Camera3D" parent="." unique_id=1685984916]
+transform = Transform3D(-0.48224303, 0, 0.8760375, 0, 1, 0, -0.8760375, 0, -0.48224303, 1076.428, 91.68451, 202.4591)
+
+[node name="Cam3_corridor2" type="Camera3D" parent="." unique_id=651541699]
+transform = Transform3D(0.55064106, 0, -0.8347422, 0, 1, 0, 0.8347422, 0, 0.55064106, -1461.2896, 122.90657, 942.33234)
+h_offset = 1.0
+v_offset = 1.0
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=929378403]
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=421268982]
+offset_right = 40.0
+offset_bottom = 23.0
+text = "100%"
+
+[node name="CameraMenu" type="Control" parent="CanvasLayer" unique_id=489977986]
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_left = 617.0
+offset_top = 198.0
+offset_right = 1116.0
+offset_bottom = 411.0
+mouse_filter = 1
+
+[node name="Button_Cam1" type="Button" parent="CanvasLayer/CameraMenu" unique_id=350113354]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.84300005
+anchor_top = 0.31800002
+anchor_right = 0.91400003
+anchor_bottom = 0.36600003
+offset_left = -101.642
+offset_top = -20.734001
+offset_right = -22.482025
+offset_bottom = 8.345978
+text = "Камера 1
+"
+
+[node name="Button_Cam2" type="Button" parent="CanvasLayer/CameraMenu" unique_id=1158614559]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.76000005
+anchor_top = 0.319
+anchor_right = 0.83100003
+anchor_bottom = 0.367
+offset_left = -194.32205
+offset_top = -19.773994
+offset_right = -115.16205
+offset_bottom = 9.306015
+text = "Камера 2
+"
+
+[node name="Button_Cam3" type="Button" parent="CanvasLayer/CameraMenu" unique_id=322248468]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.845
+anchor_top = 0.39800003
+anchor_right = 0.91600007
+anchor_bottom = 0.45200002
+offset_left = -99.722046
+offset_top = 28.065987
+offset_right = -20.56195
+offset_bottom = 56.905975
+text = "Камера 3
+"
+
+[node name="Button_Cam4" type="Button" parent="CanvasLayer/CameraMenu" unique_id=1770473250]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.758
+anchor_top = 0.40100002
+anchor_right = 0.82900006
+anchor_bottom = 0.44900003
+offset_left = -196.242
+offset_top = 29.945976
+offset_right = -117.08203
+offset_bottom = 59.025986
+text = "Камера 4
+"
+
+[node name="TimeLabel" type="Label" parent="CanvasLayer" unique_id=271569633]
+anchors_preset = -1
+anchor_left = 0.115
+anchor_right = 0.15
+anchor_bottom = 0.035
+offset_left = 0.5200043
+offset_right = 0.19999695
+offset_bottom = 0.3199997
+
+[node name="Screamerui" type="TextureRect" parent="CanvasLayer" unique_id=317330256]
+visible = false
+anchors_preset = -1
+anchor_right = 1.005
+anchor_bottom = 1.0
+offset_right = 0.23999023
+offset_bottom = -3.0
+texture = ExtResource("4_jyhfs")
+
+[node name="WinTimer" type="Timer" parent="." unique_id=1617497568]
+wait_time = 360.0
+autostart = true
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=476575150]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 104.32672, 136.58087)
+light_color = Color(0.5766784, 0.4932763, 0.3194282, 1)
+light_energy = 15.0
+light_indirect_energy = 0.675
+shadow_enabled = true
+omni_range = 160.0
+omni_attenuation = 0.2
+
+[node name="ScreamerSound" type="AudioStreamPlayer" parent="." unique_id=310793299]
+stream = ExtResource("4_choun")
+
+[node name="horrormap2" parent="." unique_id=2006725643 instance=ExtResource("4_tbgi4")]
+transform = Transform3D(32.727497, 0, 0, 0, 27.108929, 0, 0, 0, 17.49466, 0.030291557, 5.957357, 104.58107)
+
+[node name="Kanjo" type="Node3D" parent="." unique_id=2097650338]
+
+[node name="bear+animatronic+3d+model" parent="Kanjo" unique_id=310490929 instance=ExtResource("5_tbgi4")]
+transform = Transform3D(-6.5567083e-06, 0, -120, 0, 120, 0, 150, 0, -5.2453665e-06, 529.182, 4.1048203, 416.731)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1653644248]
+environment = SubResource("Environment_tbgi4")
+
+[node name="OmniLight3D3" type="OmniLight3D" parent="." unique_id=34586080]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -656.9945, 76.63234, 571.7566)
+light_color = Color(0.33838838, 0.26717484, 0.14038247, 1)
+light_energy = 25.0
+omni_range = 300.0
+omni_attenuation = 0.0
+
+[node name="Sketchfab_Scene" parent="." unique_id=849447926 instance=ExtResource("6_tefeu")]
+transform = Transform3D(19.636292, 0, 0, 0, 23.452662, 0, 0, 0, 5, -6.0969353, 8.270325, 237.47255)
+
+[node name="Sketchfab_Scene6" parent="." unique_id=380996295 instance=ExtResource("6_tefeu")]
+transform = Transform3D(19.636292, 0, 0, 0, 23.452662, 0, 0, 0, 5, -398.73065, 8.270325, 237.47255)
+
+[node name="Sketchfab_Scene7" parent="." unique_id=423673392 instance=ExtResource("6_tefeu")]
+transform = Transform3D(19.636292, 0, 0, 0, 23.452662, 0, 0, 0, 5, -791.45435, 8.270325, 237.47255)
+
+[node name="Sketchfab_Scene8" parent="." unique_id=1562529137 instance=ExtResource("6_tefeu")]
+transform = Transform3D(19.636292, 0, 0, 0, 23.452662, 0, 0, 0, 5, -1148.2256, 8.270325, 237.47255)
+
+[node name="Sketchfab_Scene9" parent="." unique_id=346613079 instance=ExtResource("6_tefeu")]
+transform = Transform3D(19.636292, 0, 0, 0, 23.452662, 0, 0, 0, 5, -1148.2256, 8.270325, 171.55284)
+
+[node name="Sketchfab_Scene19" parent="." unique_id=566695866 instance=ExtResource("6_tefeu")]
+transform = Transform3D(6.1412044, 0, 0, 0, 23.452662, 0, 0, 0, 5, -1404.7704, 8.270325, 171.55284)
+
+[node name="Sketchfab_Scene22" parent="." unique_id=1102476500 instance=ExtResource("6_tefeu")]
+transform = Transform3D(6.1412044, 0, 0, 0, 23.452662, 0, 0, 0, 5, -1288.2666, 8.270325, 874.0271)
+
+[node name="Sketchfab_Scene23" parent="." unique_id=562667630 instance=ExtResource("6_tefeu")]
+transform = Transform3D(-2.6844057e-07, 0, 5, 0, 23.452662, 0, -6.1412044, 0, -2.1855695e-07, -383.3887, 8.270325, 927.02484)
+
+[node name="Sketchfab_Scene30" parent="." unique_id=1039704295 instance=ExtResource("6_tefeu")]
+transform = Transform3D(-1.9264883e-07, 0, 5, 0, 23.452662, 0, -4.4072914, 0, -2.1855695e-07, 908.35266, 8.270325, 300.65915)
+
+[node name="Sketchfab_Scene31" parent="." unique_id=996751846 instance=ExtResource("6_tefeu")]
+transform = Transform3D(-3.295688e-07, 0, 5, 0, 23.452662, 0, -7.539655, 0, -2.1855695e-07, 1103.8636, 8.270325, 271.82068)
+
+[node name="Sketchfab_Scene10" parent="." unique_id=972819367 instance=ExtResource("6_tefeu")]
+transform = Transform3D(19.636292, 0, 0, 0, 23.452662, 0, 0, 0, 5, -755.5914, 8.270325, 171.55284)
+
+[node name="Sketchfab_Scene11" parent="." unique_id=1284298417 instance=ExtResource("6_tefeu")]
+transform = Transform3D(19.636292, 0, 0, 0, 23.452662, 0, 0, 0, 5, -396.36035, 8.270325, 171.55284)
+
+[node name="Sketchfab_Scene12" parent="." unique_id=1761492657 instance=ExtResource("6_tefeu")]
+transform = Transform3D(19.636292, 0, 0, 0, 23.452662, 0, 0, 0, 5, -553.0166, 8.270325, 933.8074)
+
+[node name="Sketchfab_Scene13" parent="." unique_id=151862035 instance=ExtResource("6_tefeu")]
+transform = Transform3D(19.636292, 0, 0, 0, 23.452662, 0, 0, 0, 5, -684.8855, 8.270325, 874.5347)
+
+[node name="Sketchfab_Scene14" parent="." unique_id=550554717 instance=ExtResource("6_tefeu")]
+transform = Transform3D(19.636292, 0, 0, 0, 23.452662, 0, 0, 0, 5, -1070.5537, 8.270325, 874.5347)
+
+[node name="Sketchfab_Scene15" parent="." unique_id=304932148 instance=ExtResource("6_tefeu")]
+transform = Transform3D(19.636292, 0, 0, 0, 23.452662, 0, 0, 0, 5, -945.62537, 8.270325, 935.42267)
+
+[node name="Sketchfab_Scene16" parent="." unique_id=1676602186 instance=ExtResource("6_tefeu")]
+transform = Transform3D(19.636292, 0, 0, 0, 23.452662, 0, 0, 0, 5, -1296.047, 7.620178, 935.154)
+
+[node name="Sketchfab_Scene17" parent="." unique_id=1313348112 instance=ExtResource("6_tefeu")]
+transform = Transform3D(-8.5832954e-07, 0, 5, 0, 23.452662, 0, -19.636292, 0, -2.1855695e-07, -1489.8397, 7.620178, 762.5612)
+
+[node name="Sketchfab_Scene18" parent="." unique_id=1008501553 instance=ExtResource("6_tefeu")]
+transform = Transform3D(-8.5832954e-07, 0, 5, 0, 23.452662, 0, -19.636292, 0, -2.1855695e-07, -1489.8397, 7.620178, 371.88696)
+
+[node name="Sketchfab_Scene20" parent="." unique_id=578794623 instance=ExtResource("6_tefeu")]
+transform = Transform3D(-8.5832954e-07, 0, 5, 0, 23.452662, 0, -19.636292, 0, -2.1855695e-07, -1367.7734, 7.620178, 455.69653)
+
+[node name="Sketchfab_Scene21" parent="." unique_id=1222090258 instance=ExtResource("6_tefeu")]
+transform = Transform3D(-8.5832954e-07, 0, 5, 0, 23.452662, 0, -19.636292, 0, -2.1855695e-07, -1369.5781, 7.620178, 697.7965)
+
+[node name="Sketchfab_Scene2" parent="." unique_id=619291038 instance=ExtResource("6_tefeu")]
+transform = Transform3D(19.636292, 0, 0, 0, 23.452662, 0, 0, 0, 5, 385.1295, 8.270325, 237.47255)
+
+[node name="Sketchfab_Scene5" parent="." unique_id=921270852 instance=ExtResource("6_tefeu")]
+transform = Transform3D(19.636292, 0, 0, 0, 23.452662, 0, 0, 0, 5, 385.1295, 8.270325, 173.19144)
+
+[node name="Sketchfab_Scene3" parent="." unique_id=1506745484 instance=ExtResource("6_tefeu")]
+transform = Transform3D(17.362188, 0, 0, 0, 23.452662, 0, 0, 0, 5, 755.5804, 8.270325, 237.47255)
+
+[node name="Sketchfab_Scene4" parent="." unique_id=2107657416 instance=ExtResource("6_tefeu")]
+transform = Transform3D(17.362188, 0, 0, 0, 23.452662, 0, 0, 0, 5, 755.5804, 8.270325, 172.53116)
+
+[node name="Sketchfab_Scene37" parent="." unique_id=1572270755 instance=ExtResource("6_tefeu")]
+transform = Transform3D(17.362188, 0, 0, 0, 23.452662, 0, 0, 0, 5, 1095.1848, 8.270325, 172.53116)
+
+[node name="Sketchfab_Scene24" parent="." unique_id=893186777 instance=ExtResource("7_o6xl0")]
+transform = Transform3D(5.0835676, 0, 0, 0, 2.0617414, 0, 0, 0, 1, -641.0392, 10.209404, 284.35904)
+
+[node name="Sketchfab_Scene26" parent="." unique_id=1883748888 instance=ExtResource("7_o6xl0")]
+transform = Transform3D(3.7897534, 0, 0, 0, 2.0617414, 0, 0, 0, 1, -865.57776, 7.2608414, 851.6898)
+
+[node name="Sketchfab_Scene27" parent="." unique_id=448709196 instance=ExtResource("7_o6xl0")]
+transform = Transform3D(-5.510563e-08, 0, 1, 0, 2.0617414, 0, -1.26067, 0, -4.371139e-08, -102.56738, 4.750725, 393.0492)
+
+[node name="Sketchfab_Scene28" parent="." unique_id=801388824 instance=ExtResource("7_o6xl0")]
+transform = Transform3D(-5.510563e-08, 0, 1, 0, 2.0617414, 0, -1.26067, 0, -4.371139e-08, -102.56738, 3.7209854, 744.02625)
+
+[node name="Sketchfab_Scene29" parent="." unique_id=1694569011 instance=ExtResource("7_o6xl0")]
+transform = Transform3D(1.26067, 0, 0, 0, 2.0617414, 0, 0, 0, 1, -233.10974, 8.249184, 855.9197)
+
+[node name="Sketchfab_Scene25" parent="." unique_id=1868302080 instance=ExtResource("7_o6xl0")]
+transform = Transform3D(-1.2793788e-07, 0, 1, 0, 2.0617414, 0, -2.9268775, 0, -4.371139e-08, -1183.7855, -1.0014725, 577.6003)
+
+[node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=556488694]
+transform = Transform3D(1, 0, 0, 0, -0.039399367, 0.9992236, 0, -0.9992236, -0.039399367, -993.70776, 137.82861, 933.786)
+light_color = Color(0.48525977, 0.35722855, 0.021954553, 1)
+light_energy = 10.0
+shadow_enabled = true
+spot_range = 178.66313
+spot_attenuation = 0.2
+
+[node name="SpotLight3D2" type="SpotLight3D" parent="." unique_id=1038540203]
+transform = Transform3D(1, 0, 0, 0, -0.039399367, 0.9992236, 0, -0.9992236, -0.039399367, -1333.7257, 137.82861, 933.786)
+light_color = Color(0.48525977, 0.35722855, 0.021954553, 1)
+light_energy = 10.0
+shadow_enabled = true
+spot_range = 178.66313
+spot_attenuation = 0.2
+
+[node name="SpotLight3D3" type="SpotLight3D" parent="." unique_id=2086237142]
+transform = Transform3D(1, 0, 0, 0, -0.039399367, 0.9992236, 0, -0.9992236, -0.039399367, -1403.3354, 137.82861, 673.6921)
+light_color = Color(0.48525977, 0.35722855, 0.021954553, 1)
+light_energy = 10.0
+shadow_enabled = true
+spot_range = 178.66313
+spot_attenuation = 0.2
+
+[node name="SpotLight3D4" type="SpotLight3D" parent="." unique_id=404195489]
+transform = Transform3D(1, 0, 0, 0, -0.039399367, 0.9992236, 0, -0.9992236, -0.039399367, -1403.3354, 137.82861, 437.49133)
+light_color = Color(0.48525977, 0.35722855, 0.021954553, 1)
+light_energy = 10.0
+shadow_enabled = true
+spot_range = 178.66313
+spot_attenuation = 0.2
+
+[node name="SpotLight3D5" type="SpotLight3D" parent="." unique_id=1945041795]
+transform = Transform3D(1, 0, 0, 0, -0.039399367, 0.9992236, 0, -0.9992236, -0.039399367, -1211.7891, 137.82861, 228.40903)
+light_color = Color(0.48525977, 0.35722855, 0.021954553, 1)
+light_energy = 10.0
+shadow_enabled = true
+spot_range = 178.66313
+spot_attenuation = 0.2
+
+[node name="SpotLight3D6" type="SpotLight3D" parent="." unique_id=207512367]
+transform = Transform3D(1, 0, 0, 0, -0.039399367, 0.9992236, 0, -0.9992236, -0.039399367, -955.158, 137.82861, 228.40903)
+light_color = Color(0.48525977, 0.35722855, 0.021954553, 1)
+light_energy = 10.0
+shadow_enabled = true
+spot_range = 178.66313
+spot_attenuation = 0.2
+
+[node name="SpotLight3D7" type="SpotLight3D" parent="." unique_id=1775376899]
+transform = Transform3D(1, 0, 0, 0, -0.039399367, 0.9992236, 0, -0.9992236, -0.039399367, -645.01135, 137.82861, 228.40903)
+light_color = Color(0.48525977, 0.35722855, 0.021954553, 1)
+light_energy = 10.0
+shadow_enabled = true
+spot_range = 178.66313
+spot_attenuation = 0.2
+
+[node name="SpotLight3D8" type="SpotLight3D" parent="." unique_id=725785378]
+transform = Transform3D(1, 0, 0, 0, -0.039399367, 0.9992236, 0, -0.9992236, -0.039399367, -360.55725, 137.82861, 228.40903)
+light_color = Color(0.48525977, 0.35722855, 0.021954553, 1)
+light_energy = 10.0
+shadow_enabled = true
+spot_range = 178.66313
+spot_attenuation = 0.2
+
+[node name="SpotLight3D9" type="SpotLight3D" parent="." unique_id=1924661627]
+transform = Transform3D(1, 0, 0, 0, -0.039399367, 0.9992236, 0, -0.9992236, -0.039399367, 353.51416, 137.82861, 228.40903)
+light_color = Color(0.48525977, 0.35722855, 0.021954553, 1)
+light_energy = 10.0
+shadow_enabled = true
+spot_range = 178.66313
+spot_attenuation = 0.2
+
+[node name="SpotLight3D10" type="SpotLight3D" parent="." unique_id=1388487382]
+transform = Transform3D(1, 0, 0, 0, -0.039399367, 0.9992236, 0, -0.9992236, -0.039399367, 678.092, 184.17413, 228.40903)
+light_color = Color(0.48525977, 0.35722855, 0.021954553, 1)
+light_energy = 8.0
+shadow_enabled = true
+spot_range = 283.61
+spot_attenuation = -0.1
+
+[node name="SpotLight3D11" type="SpotLight3D" parent="." unique_id=1273006037]
+transform = Transform3D(1, 0, 0, 0, -0.039399367, 0.9992236, 0, -0.9992236, -0.039399367, 947.74115, 137.82861, 228.40903)
+light_color = Color(0.48525977, 0.35722855, 0.021954553, 1)
+light_energy = 10.0
+shadow_enabled = true
+spot_range = 178.66313
+spot_attenuation = 0.2
+
+[node name="doorsound" type="AudioStreamPlayer" parent="." unique_id=380665159]
+stream = ExtResource("9_ya4ey")
+
+[node name="tabletsound" type="AudioStreamPlayer" parent="." unique_id=157210375]
+stream = ExtResource("10_eb6dy")
+
+[node name="kanjosteps" type="AudioStreamPlayer" parent="." unique_id=626858939]
+stream = ExtResource("11_eb6dy")
+
+[node name="Sketchfab_Scene32" parent="." unique_id=1879942508 instance=ExtResource("12_trceg")]
+transform = Transform3D(-1.7484555e-05, 0, -400, 0, 400, 0, 400, 0, -1.7484555e-05, -143.26564, 4.794235, 100.4778)
+
+[node name="pos_1_kid_room" type="Marker3D" parent="." unique_id=722641232]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -376.60803, 0, 574.21027)
+
+[node name="pos_0_springy" type="Marker3D" parent="." unique_id=627275343]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 436.78986, 0, 424.84894)
+
+[node name="pos_2_corridor" type="Marker3D" parent="." unique_id=2018491917]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -906.78723, 0, 935.577)
+
+[node name="pos_3_corridor2" type="Marker3D" parent="." unique_id=1946767291]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1410.6656, 0, 596.72406)
+
+[node name="pos_5_office" type="Marker3D" parent="." unique_id=331910560]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -274.64294, 0, 242.18506)
+
+[node name="pos_4_corridor3" type="Marker3D" parent="." unique_id=2099683833]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -991.2112, 0, 242.18506)
+
+[node name="Springy" type="Node" parent="." unique_id=2069150706]
+
+[node name="rusted+robot+bunny+3d+model" parent="Springy" unique_id=1257453794 instance=ExtResource("13_trceg")]
+transform = Transform3D(-5.4639236e-06, 0, -125, 0, 125, 0, 125, 0, -5.4639236e-06, 427.42334, 8.5284195, 311.61407)
+
+[node name="Sketchfab_Scene33" parent="." unique_id=564005470 instance=ExtResource("14_jkv2x")]
+transform = Transform3D(-0.0576662, 0, -8.742277e-09, 0, 0.059325285, 0, 5.0413393e-09, 0, -0.099999994, 16.60207, 60.93949, 240.49117)
+
+[node name="Sketchfab_Scene34" parent="." unique_id=1039703697 instance=ExtResource("15_jbj1t")]
+transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, -311.69336, 59.25421, 458.74908)
+
+[node name="Sketchfab_Scene35" parent="." unique_id=360143923 instance=ExtResource("15_jbj1t")]
+transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, -512.16315, 51.50289, 458.74908)
+
+[node name="Sketchfab_Scene36" parent="." unique_id=482593745 instance=ExtResource("15_jbj1t")]
+transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, -754.52203, 54.111313, 458.74908)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=919844036]
+transform = Transform3D(1672.0222, 0, 0, 0, 1.1372262, 0, 0, 0, 846.07306, -154.88739, 219.70706, 309.0924)
+size = Vector3(1.8405762, 1, 1.7473297)
+material = SubResource("StandardMaterial3D_jkv2x")
+
+[node name="OmniLight3D4" type="OmniLight3D" parent="." unique_id=496712282]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 525.0694, 36.038483, 580.31836)
+light_color = Color(0.48335564, 0.3849429, 0.12358614, 1)
+light_energy = 20.0
+light_indirect_energy = 1.19
+light_volumetric_fog_energy = 0.845
+light_size = 0.083
+shadow_enabled = true
+omni_range = 599.115
+omni_attenuation = 0.4
+omni_shadow_mode = 0
+
+[node name="rightdoor" parent="." unique_id=1298149585 instance=ExtResource("16_jbj1t")]
+transform = Transform3D(2.0511413, 0, 0, 0, 27.98812, 0, 0, 0, 17.918415, -203.14, 32.240936, 228.635)
+
+[node name="leftdoor" parent="." unique_id=418388901 instance=ExtResource("16_jbj1t")]
+transform = Transform3D(2.051, 0, 0, 0, 27.988, 0, 0, 0, 17.918, 192.443, 35.92846, 229.98625)
+
+[node name="leftlight" type="OmniLight3D" parent="." unique_id=1173380166]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 279.52206, 75.46662, 226.82016)
+visible = false
+light_energy = 5.0
+omni_range = 75.0
+omni_attenuation = 0.0
+
+[node name="leftlight2" type="OmniLight3D" parent="." unique_id=1118272808]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -277.8575, 75.46662, 226.82016)
+visible = false
+light_energy = 5.0
+omni_range = 75.0
+omni_attenuation = 0.0
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="pressed" from="CanvasLayer/CameraMenu/Button_Cam1" to="." method="_on_button_cam_1_pressed"]
+[connection signal="pressed" from="CanvasLayer/CameraMenu/Button_Cam2" to="." method="_on_button_cam_2_pressed"]
+[connection signal="pressed" from="CanvasLayer/CameraMenu/Button_Cam3" to="." method="_on_button_cam_3_pressed"]
+[connection signal="pressed" from="CanvasLayer/CameraMenu/Button_Cam4" to="." method="_on_button_cam_4_pressed"]
+[connection signal="timeout" from="WinTimer" to="." method="_on_win_timer_timeout"]

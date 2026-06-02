@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://bdledfn43l5gb"]
+
+[ext_resource type="Script" uid="uid://o5iuhcqhovj3" path="res://scenes/main_menu.gd" id="1_l6cm7"]
+
+[node name="Main menu" type="Control" unique_id=1511124452 node_paths=PackedStringArray("start_button")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_l6cm7")
+start_button = NodePath("Button")
+game_scene_path = "res://Scenes/Main.tscn"
+
+[node name="Button" type="Button" parent="." unique_id=1214376826]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.337
+anchor_top = 0.505
+anchor_right = 0.634
+anchor_bottom = 0.61300004
+offset_left = -0.22399902
+offset_top = -0.23999023
+offset_right = -0.36798096
+offset_bottom = -0.22402954
+text = "ИГРАТЬ"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
